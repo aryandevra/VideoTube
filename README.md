@@ -8,7 +8,7 @@ VideoTube allows users to discover and watch videos, create accounts, upload con
 
 ## 🚀 Live Demo
 
-🔗 https://videotubing24.vercel.app
+🔗 https://videotube-24.vercel.app
 
 ---
 
