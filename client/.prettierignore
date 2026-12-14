@@ -1,0 +1,14 @@
+.vscode/
+node_modules/
+public/
+dist/
+build/
+
+*.env* 
+
+*.tmp
+tmp/
+temp/
+
+package-lock.json
+package.json

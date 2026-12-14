@@ -1,0 +1,26 @@
+{
+  "name": "videotube",
+  "version": "1.0.0",
+  "description": "VideoTube — a full-stack video-sharing platform with secure authentication, video management, social interactions, subscriptions, playlists, and creator analytics.",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "client": "npm run dev --prefix client",
+    "server": "npm run dev --prefix server",
+    "dev": "concurrently -n SERVER,CLIENT -c yellow,blue -k \"npm run server\" \"npm run client\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aryandevra/VideoTube.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/aryandevra/VideoTube/issues"
+  },
+  "homepage": "https://github.com/aryandevra/VideoTube#readme",
+  "devDependencies": {
+    "concurrently": "^10.0.7"
+  }
+}
